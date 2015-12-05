@@ -1,3 +1,5 @@
+http://sirmerr.github.io/BattleShips
+
 # Form Setup
 1. The form for this application should consist of the `two grids` used by the user to track his/her and the computer’s shots (I.E. A Ship grid where the user’s boats will reside and a Targeting grid where the user will plan his/her shots). Each grid should have the columns labeled from 1 to 10 and the rows labeled from A to J
 2. You should also have an area where the unplaced ships reside (`the shipyard`) so the user can see what ships he/she will have to place. This area can be hidden when all the ships have been placed on the grid.
