@@ -18,5 +18,7 @@ Phase 1 of the game, where the user enters his name and chooses a computer diffi
 ##ShipPlacement.xaml(.cs)
 Phase 2 of the game, where the user places the ships in a 10x10 grid (A1,A2...J10). At the time this was written, I was attempting to use shapes (made with `Canvas`, `Path`, `GeometryGroup`, `EllipseGeometry` and `LineGeometry`), which are different size ellipses with lines to represent the number of squares a ship should take, that could be dragged and dropped onto the grid. The issue is snapping the shape to the grid, as at present nothing defines the limitations on where and how it can be moved. If I cannot find proper information on how to achieve this, I will resort to a different method. There is also a need to change the orientation of the ship, which will be done using an `enum` and a variable to determine which ship the user has clicked on last.
 
+*Edit 1: The ship placement will be done with clicks instead of drag and drop until further notice
+
 ##PlayVSComp.xaml(.cs)
 Not yet started. There should be two grids. One being the user's ships which will interact with the computer's attacks and computer's grid with hidden ships, which will interact with the user's attacks.
