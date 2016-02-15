@@ -21,4 +21,5 @@ Phase 2 of the game, where the user places the ships in a 10x10 grid (A1,A2...J1
 *Edit 1: The ship placement will be done with clicks instead of drag and drop until further notice
 
 ##PlayVSComp.xaml(.cs)
-Not yet started. There should be two grids. One being the user's ships which will interact with the computer's attacks and computer's grid with hidden ships, which will interact with the user's attacks.
+
+The project is henceforth completed and open to optimization.
